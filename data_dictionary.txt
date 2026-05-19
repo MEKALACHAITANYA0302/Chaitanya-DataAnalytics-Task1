@@ -1,0 +1,6 @@
+order_id : Unique order ID
+customer_name : Name of customer
+sales : Sales amount
+profit : Profit amount
+category : Product category
+profit_percentage : Calculated profit percentage
